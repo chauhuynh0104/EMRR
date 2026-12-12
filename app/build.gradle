@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'com.chau.timeemr'
+    namespace 'com.chau.emr'
     compileSdk 35
 
     defaultConfig {
-        applicationId 'com.chau.timeemr'
+        applicationId 'com.chau.emr'
         minSdk 23
         targetSdk 35
         versionCode 1
