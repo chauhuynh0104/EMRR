@@ -37,7 +37,7 @@ public class MainActivity extends Activity {
         settings.setBuiltInZoomControls(true);
         settings.setDisplayZoomControls(false);
         settings.setUseWideViewPort(true);
-        settings.setLoadWithOverviewMode(false);
+        settings.setLoadWithOverviewMode(true);
         settings.setTextZoom(140);
         settings.setAllowFileAccess(false);
         settings.setAllowContentAccess(false);
